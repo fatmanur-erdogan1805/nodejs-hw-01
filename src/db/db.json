@@ -1,1 +1,37 @@
-[]
+[
+  {
+    "id": "addd6080-dffb-46a2-b508-7c28cd0a26a2",
+    "name": "Loren Emmerich",
+    "phone": "465-713-7994 x810",
+    "email": "Jasmin.Streich@gmail.com",
+    "job": "Corporate Solutions Officer"
+  },
+  {
+    "id": "9143b6c8-d106-41d1-9a24-89ba942d4bea",
+    "name": "Mrs. Allison Auer",
+    "phone": "218.801.3737",
+    "email": "Tyrell16@gmail.com",
+    "job": "International Paradigm Supervisor"
+  },
+  {
+    "id": "fcabd989-b4a8-47bb-96d2-7b46e95d2b68",
+    "name": "Kristy Friesen",
+    "phone": "634-713-2675 x318",
+    "email": "Icie0@gmail.com",
+    "job": "Legacy Marketing Liaison"
+  },
+  {
+    "id": "1648332b-97ec-4461-be34-a0b880374157",
+    "name": "Teri Wilderman",
+    "phone": "468-327-3706",
+    "email": "Brionna_Torphy@hotmail.com",
+    "job": "International Accounts Manager"
+  },
+  {
+    "id": "319179ce-6bb5-462c-87ff-503d8f06160d",
+    "name": "Arthur Koss",
+    "phone": "1-756-284-9984 x92668",
+    "email": "Earnestine.Kemmer18@gmail.com",
+    "job": "National Web Planner"
+  }
+]
